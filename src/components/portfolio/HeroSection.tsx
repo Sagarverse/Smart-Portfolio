@@ -146,7 +146,7 @@ export default function HeroSection() {
       >
         <div className="text-right">
           <p className="text-[10px] font-mono tracking-[0.2em] uppercase text-neutral-600 mb-1">CGPA</p>
-          <p className="text-4xl font-black text-white tracking-tight">8.67</p>
+          <p className="text-4xl font-black text-white tracking-tight">8.87</p>
         </div>
       </motion.div>
 
