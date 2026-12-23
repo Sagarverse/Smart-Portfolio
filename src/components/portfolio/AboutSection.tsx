@@ -64,7 +64,7 @@ export default function AboutSection() {
           {[
             { value: "12+", label: "Projects" },
             { value: "4×", label: "Hackathon Wins" },
-            { value: "8.67", label: "CGPA" },
+            { value: "8.87", label: "CGPA" },
             { value: "25+", label: "Repositories" },
           ].map((stat, i) => (
             <motion.div
