@@ -9,8 +9,8 @@ A full-stack, production-ready personal productivity web application with portfo
 **Sagar M**  
 Bengaluru, Karnataka 562112  
 📞 +91 9019989269  
-✉️ sagisagar1974@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/sagar-m-32aa951b4) | [GitHub](https://github.com/sgrkannada)
+✉️ sagarmohan.pro@gmail.com  
+[LinkedIn](https://linkedin.com/in/sagarverse) | [GitHub](https://github.com/Sagarverse)
 
 ### 🎯 Career Objective
 Motivated **Data Science** student seeking an **entry-level role** to apply **Python** and **software skills** in **AI-driven projects**, solving real-world problems while contributing to company growth.
