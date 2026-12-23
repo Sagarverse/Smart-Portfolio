@@ -71,9 +71,9 @@ export default function ContactSection() {
             </p>
 
             <div className="space-y-6 pt-4">
-              <a href="mailto:sagisagar1974@gmail.com" className="group flex items-baseline gap-8 py-4 border-b border-white/[0.04] hover:border-white/[0.08] transition-colors">
+              <a href="mailto:sagarmohan.pro@gmail.com" className="group flex items-baseline gap-8 py-4 border-b border-white/[0.04] hover:border-white/[0.08] transition-colors">
                 <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-neutral-600 shrink-0">Email</span>
-                <span className="text-white group-hover:text-neutral-300 transition-colors">sagisagar1974@gmail.com</span>
+                <span className="text-white group-hover:text-neutral-300 transition-colors">sagarmohan.pro@gmail.com</span>
               </a>
               <div className="flex items-baseline gap-8 py-4 border-b border-white/[0.04]">
                 <span className="text-[10px] font-mono tracking-[0.2em] uppercase text-neutral-600 shrink-0">Location</span>
